@@ -4,153 +4,336 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>오늘밤테라피 평택점 | 평택 권역별 테라피 안내</title>
-  <meta name="description" content="오늘밤테라피 평택점 메인 및 평택역·비전동, 소사벌·합정동, 안중·포승·팽성 권역별 안내. 대표 문의 0507-1280-3199." />
+  <meta name="description" content="오늘밤테라피 평택점 코스·시간 안내, 4단계 진행 순서, 평택 권역별 하부 페이지 및 직통 상담(0507-1280-3199)." />
   <link rel="canonical" href="https://pt-tonight-therapy.pages.dev/" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="./index.html" class="brand">
-        <span class="brand-mark">TONIGHT</span>
-        <span class="brand-name">오늘밤테라피 평택점</span>
+  <header class="site-nav">
+    <div class="wrap nav-row">
+      <a href="./index.html" class="logo-box">
+        <span class="logo-title">오늘밤테라피 평택점</span>
+        <span class="logo-sub">PYEONGTAEK GUIDE</span>
       </a>
-      <nav class="gnb" aria-label="메인 메뉴">
-        <a href="#zones">평택 권역</a>
-        <a href="#programs">이용 안내</a>
-        <a href="./regions/pyeongtaek-station.html">평택역·비전</a>
-        <a href="./regions/sosabeol.html">소사벌·합정</a>
-        <a href="./regions/anjung-poseung.html">안중·포승·팽성</a>
+      <nav class="nav-links" aria-label="주요 섹션 이동">
+        <a href="#area-frames">01 권역 프레임</a>
+        <a href="#course-matrix">02 코스·시간</a>
+        <a href="#route-steps">03 이용 순서</a>
+        <a href="#location-index">04 지역 색인</a>
+        <a href="#quick-check">05 FAQ</a>
       </nav>
-      <a href="tel:0507-1280-3199" class="header-cta">0507-1280-3199</a>
+      <a href="tel:0507-1280-3199" class="nav-call">전화 상담 0507-1280-3199 ↗</a>
     </div>
   </header>
 
   <main>
-    <section class="hero-band">
-      <div class="container hero-grid">
-        <div>
-          <div class="pill">PYEONGTAEK PREMIUM GUIDE · 0507-1280-3199</div>
-          <h1>평택 전역을 잇는<br /><span class="grad-text">오늘밤테라피 평택점</span></h1>
-          <p class="hero-copy">
-            평택역·비전동, 소사벌·합정동, 안중·포승·팽성까지 권역별 전용 안내 페이지와
-            직통 상담 연결을 한곳에 모았습니다. 원하는 권역을 선택해 상세 페이지로 이동하세요.
-          </p>
-          <div class="hero-btns">
-            <a href="#zones" class="btn-gold">권역별 페이지 둘러보기</a>
-            <button type="button" class="btn-ghost" id="copyPhoneHero">번호 복사 · 0507-1280-3199</button>
+    <section class="hero-section">
+      <div class="wrap hero-split">
+        <div class="hero-copy-col">
+          <div class="meta-line">
+            <span>PYEONGTAEK · TONIGHT THERAPY</span>
+            <span>CALL 0507-1280-3199</span>
           </div>
-          <p class="toast-msg" id="heroToast" aria-live="polite"></p>
+          <h1>오늘밤테라피 평택점,<br />머무는 곳부터 맞추는<br />평택 권역 안내.</h1>
+          <p class="hero-lead">
+            평택역·비전동, 소사벌·합정동, 안중·포승·팽성 등 평택 주요 권역별 안내와 코스·시간 구성을
+            한눈에 비교해 보세요. 세부 안내와 상담 연결은 <strong>0507-1280-3199</strong>로 진행됩니다.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#course-matrix" class="btn-solid">코스·시간 안내 보기 ↓</a>
+            <button type="button" class="btn-outline" id="copyBtn">0507-1280-3199 복사</button>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+
+          <dl class="hero-specs">
+            <div>
+              <dt>AREA</dt>
+              <dd>평택 전 권역</dd>
+            </div>
+            <div>
+              <dt>DURATION</dt>
+              <dd>60 / 90 / 120분</dd>
+            </div>
+            <div>
+              <dt>CONTACT</dt>
+              <dd>0507-1280-3199</dd>
+            </div>
+          </dl>
         </div>
 
-        <aside class="hero-card">
-          <div class="card-tag">DIRECT DESK</div>
-          <h2>오늘밤테라피 평택점 직통 안내</h2>
-          <ul class="spec-list">
-            <li><span>지점명</span><strong>오늘밤테라피 평택점</strong></li>
-            <li><span>주력 권역</span><strong>평택시 전 지역</strong></li>
-            <li><span>상담 번호</span><strong>0507-1280-3199</strong></li>
-            <li><span>전용 페이지</span><strong>권역별 3개 하부 페이지</strong></li>
-          </ul>
-          <a href="tel:0507-1280-3199" class="full-call-btn">바로 전화 연결하기</a>
+        <aside class="hero-visual-col">
+          <div class="visual-frame">
+            <div class="visual-top">
+              <span>01 / PYEONGTAEK</span>
+              <span>TONIGHT THERAPY</span>
+            </div>
+            <div class="visual-art">
+              <p class="visual-kicker">REGIONAL SUBPAGES</p>
+              <h2>평택 세부 권역<br />전용 페이지 바로가기</h2>
+              <div class="quick-sub-links">
+                <a href="./regions/pyeongtaek-station.html">평택역·비전동 권역 ↗</a>
+                <a href="./regions/sosabeol.html">소사벌·합정동 권역 ↗</a>
+                <a href="./regions/anjung-poseung.html">안중·포승·팽성 권역 ↗</a>
+              </div>
+            </div>
+          </div>
         </aside>
       </div>
     </section>
 
-    <section id="zones" class="section-pad">
-      <div class="container">
-        <div class="section-head">
+    <section id="area-frames" class="band">
+      <div class="wrap">
+        <div class="band-head">
           <div>
-            <span class="eyebrow">REGIONAL SUBPAGES</span>
-            <h2>평택 세부 권역 하부 페이지</h2>
+            <span class="sec-num">01 AREA FRAMES</span>
+            <h2>권역부터 고르고,<br />상세 페이지로 이동.</h2>
           </div>
-          <div class="filter-group" role="tablist" aria-label="권역 필터">
-            <button type="button" class="filter-chip active" data-filter="all">전체 권역</button>
-            <button type="button" class="filter-chip" data-filter="center">도심·역세권</button>
-            <button type="button" class="filter-chip" data-filter="west">서부·남부권</button>
-          </div>
+          <p class="band-note">원하는 권역 카드를 선택하면 해당 평택 세부 지역 하부 페이지로 연결됩니다.</p>
         </div>
 
-        <div class="zone-grid">
-          <article class="zone-card" data-category="center">
-            <div class="zone-top">
-              <span class="zone-badge">SUBPAGE 01</span>
-              <span class="zone-code">STATION & BIJEON</span>
-            </div>
+        <div class="frame-grid">
+          <a href="./regions/pyeongtaek-station.html" class="frame-card">
+            <span class="frame-idx">01 · STATION &amp; BIJEON</span>
             <h3>평택역 · 비전동 권역</h3>
-            <p>평택역 중심 상권과 비전동 주요 생활권을 기준으로 정리한 전용 안내 페이지입니다.</p>
-            <div class="zone-meta">
-              <span>주요 생활권: 평택역, 비전동, 용이동</span>
-              <span>문의: 0507-1280-3199</span>
-            </div>
-            <a href="./regions/pyeongtaek-station.html" class="zone-link">평택역·비전동 페이지 열기 →</a>
-          </article>
+            <p>평택역 주변, 비전동, 용이동 등 평택 도심 핵심 생활권 중심 안내</p>
+            <span class="frame-go">하부 페이지 보기 ↗</span>
+          </a>
 
-          <article class="zone-card" data-category="center">
-            <div class="zone-top">
-              <span class="zone-badge">SUBPAGE 02</span>
-              <span class="zone-code">SOSABEOL & HAPJEONG</span>
-            </div>
+          <a href="./regions/sosabeol.html" class="frame-card">
+            <span class="frame-idx">02 · SOSABEOL &amp; HAPJEONG</span>
             <h3>소사벌 · 합정동 권역</h3>
-            <p>소사벌 지구와 합정동 일대 이동 동선과 이용 안내를 담은 전용 페이지입니다.</p>
-            <div class="zone-meta">
-              <span>주요 생활권: 소사벌, 합정동, 세교동</span>
-              <span>문의: 0507-1280-3199</span>
-            </div>
-            <a href="./regions/sosabeol.html" class="zone-link">소사벌·합정동 페이지 열기 →</a>
-          </article>
+            <p>소사벌 지구, 합정동, 세교동 권역의 이동 동선과 이용 안내</p>
+            <span class="frame-go">하부 페이지 보기 ↗</span>
+          </a>
 
-          <article class="zone-card" data-category="west">
-            <div class="zone-top">
-              <span class="zone-badge">SUBPAGE 03</span>
-              <span class="zone-code">ANJUNG · POSEUNG · PAENGSEONG</span>
-            </div>
+          <a href="./regions/anjung-poseung.html" class="frame-card">
+            <span class="frame-idx">03 · ANJUNG · POSEUNG · PAENGSEONG</span>
             <h3>안중 · 포승 · 팽성 권역</h3>
-            <p>안중읍, 포승읍, 팽성읍 등 평택 서남부 권역 안내를 특화 구성한 하부 페이지입니다.</p>
-            <div class="zone-meta">
-              <span>주요 생활권: 안중, 포승, 팽성</span>
-              <span>문의: 0507-1280-3199</span>
-            </div>
-            <a href="./regions/anjung-poseung.html" class="zone-link">안중·포승·팽성 페이지 열기 →</a>
-          </article>
+            <p>안중읍, 포승읍, 팽성읍 등 평택 서남부 권역 전용 안내</p>
+            <span class="frame-go">하부 페이지 보기 ↗</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section id="programs" class="section-pad alt-surface">
-      <div class="container">
-        <span class="eyebrow">SERVICE HIGHLIGHTS</span>
-        <h2>오늘밤테라피 평택점 이용 포인트</h2>
-        <div class="feature-grid">
-          <div class="feature-box">
-            <span class="num">01</span>
-            <h3>권역별 독립 랜딩 구성</h3>
-            <p>단순 텍스트 나열이 아닌 권역별 개별 URL로 구성해 각 지역 정보를 선명하게 전달합니다.</p>
+    <section id="course-matrix" class="band band-alt">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <span class="sec-num">02 COURSE MATRIX</span>
+            <h2>코스 하나, 시간 하나.<br />필요한 관리 흐름 비교.</h2>
           </div>
-          <div class="feature-box">
-            <span class="num">02</span>
-            <h3>원클릭 전화 및 복사 지원</h3>
-            <p>0507-1280-3199 번호를 모바일 통화 연결과 클립보드 복사로 즉시 활용할 수 있습니다.</p>
-          </div>
-          <div class="feature-box">
-            <span class="num">03</span>
-            <h3>검색엔진 구조 반영</h3>
-            <p>메인 및 세부 권역 페이지 경로를 sitemap.xml과 robots.txt에 함께 반영했습니다.</p>
+          <div class="time-pills" aria-label="이용 시간 선택">
+            <button type="button" class="time-pill active" data-time="60분">60분</button>
+            <button type="button" class="time-pill" data-time="90분">90분</button>
+            <button type="button" class="time-pill" data-time="120분">120분</button>
           </div>
         </div>
+
+        <div class="course-cards">
+          <article class="course-item">
+            <span class="item-no">01 · BASIC</span>
+            <h3>바디 릴렉스 코스</h3>
+            <p>목·어깨·등·허리 등 긴장 부위를 균형 있게 풀어주는 기본 관리 흐름입니다.</p>
+            <p class="selected-time-line">선택 시간: <strong class="js-time-label">60분</strong> · 문의 0507-1280-3199</p>
+            <a href="tel:0507-1280-3199" class="item-link">상담 연결 ↗</a>
+          </article>
+
+          <article class="course-item">
+            <span class="item-no">02 · AROMA</span>
+            <h3>아로마 테라피 코스</h3>
+            <p>부드러운 흐름과 향 중심으로 심신의 긴장을 차분히 내려놓는 관리입니다.</p>
+            <p class="selected-time-line">선택 시간: <strong class="js-time-label">60분</strong> · 문의 0507-1280-3199</p>
+            <a href="tel:0507-1280-3199" class="item-link">상담 연결 ↗</a>
+          </article>
+
+          <article class="course-item">
+            <span class="item-no">03 · SPECIAL</span>
+            <h3>스페셜 리커버리 코스</h3>
+            <p>집중 케어와 전신 휴식을 넉넉하게 결합한 프리미엄 구성입니다.</p>
+            <p class="selected-time-line">선택 시간: <strong class="js-time-label">60분</strong> · 문의 0507-1280-3199</p>
+            <a href="tel:0507-1280-3199" class="item-link">상담 연결 ↗</a>
+          </article>
+        </div>
+
+        <div class="matrix-table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>코스</th>
+                <th>60분</th>
+                <th>90분</th>
+                <th>120분</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>바디 릴렉스</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+              </tr>
+              <tr>
+                <td>아로마 테라피</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+              </tr>
+              <tr>
+                <td>스페셜 리커버리</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+                <td>상담 안내</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="table-foot">상세 조건과 현재 이용 가능 시간은 <strong>0507-1280-3199</strong> 통화에서 최종 안내해 드립니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="route-steps" class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <span class="sec-num">03 ROUTE TO REST</span>
+            <h2>문의 한 번에서<br />이용까지 4단계.</h2>
+          </div>
+          <p class="band-note">위치와 희망 시간을 먼저 말씀해 주시면 코스를 차분히 맞춰드립니다.</p>
+        </div>
+
+        <div class="step-row">
+          <div class="step-box">
+            <span class="step-tag">01</span>
+            <h3>평택 내 위치 확인</h3>
+            <p>평택역·비전동, 소사벌·합정동, 안중·포승·팽성 등 계신 권역과 희망 시간을 정합니다.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-tag">02</span>
+            <h3>코스와 시간 선택</h3>
+            <p>바디 릴렉스, 아로마, 스페셜 중 원하는 방식과 60·90·120분 구성을 고릅니다.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-tag">03</span>
+            <h3>0507-1280-3199 상담 확정</h3>
+            <p>직통 번호로 연락해 방문 가능 시각과 세부 진행 내용을 확인합니다.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-tag">04</span>
+            <h3>편안한 관리 진행</h3>
+            <p>확정된 일정에 맞춰 오늘밤테라피 평택점 안내대로 이용을 진행합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location-index" class="band band-alt">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <span class="sec-num">04 LOCATION INDEX</span>
+            <h2>평택 세부 지역 색인</h2>
+          </div>
+          <a href="tel:0507-1280-3199" class="inline-call">전화로 지역 확인 ↗</a>
+        </div>
+
+        <div class="index-grid">
+          <div class="index-col">
+            <h3>평택역 · 비전동 권역</h3>
+            <ul>
+              <li><a href="./regions/pyeongtaek-station.html">평택역 일대</a></li>
+              <li><a href="./regions/pyeongtaek-station.html">비전동 중심가</a></li>
+              <li><a href="./regions/pyeongtaek-station.html">용이동 권역</a></li>
+            </ul>
+          </div>
+          <div class="index-col">
+            <h3>소사벌 · 합정동 권역</h3>
+            <ul>
+              <li><a href="./regions/sosabeol.html">소사벌 상권</a></li>
+              <li><a href="./regions/sosabeol.html">합정동 생활권</a></li>
+              <li><a href="./regions/sosabeol.html">세교동 주변</a></li>
+            </ul>
+          </div>
+          <div class="index-col">
+            <h3>안중 · 포승 · 팽성 권역</h3>
+            <ul>
+              <li><a href="./regions/anjung-poseung.html">안중읍 권역</a></li>
+              <li><a href="./regions/anjung-poseung.html">포승읍 권역</a></li>
+              <li><a href="./regions/anjung-poseung.html">팽성읍 권역</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quick-check" class="band">
+      <div class="wrap">
+        <span class="sec-num">05 QUICK CHECK</span>
+        <h2>문의 전, 네 가지 확인.</h2>
+
+        <div class="acc-list">
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">
+              <span>01 · 오늘밤테라피 평택점 직통 번호는 무엇인가요?</span>
+              <span class="acc-sign">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>대표 연락처는 <strong>0507-1280-3199</strong>입니다. 평택 권역별 안내 및 상담을 바로 연결하실 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">
+              <span>02 · 평택 내 어떤 지역까지 안내받을 수 있나요?</span>
+              <span class="acc-sign">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>평택역·비전동, 소사벌·합정동, 안중·포승·팽성 등 평택 주요 권역을 하부 페이지와 전화 상담으로 안내합니다.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">
+              <span>03 · 코스를 미리 정하지 않고 문의해도 되나요?</span>
+              <span class="acc-sign">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>네, 현재 계신 권역과 희망 시간대를 먼저 말씀해 주신 뒤 코스와 시간을 상담에서 함께 비교하실 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">
+              <span>04 · 하부 페이지 주소는 어떻게 구성되어 있나요?</span>
+              <span class="acc-sign">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>메인 주소 <code>https://pt-tonight-therapy.pages.dev/</code> 아래에 <code>/regions/pyeongtaek-station.html</code>, <code>/regions/sosabeol.html</code>, <code>/regions/anjung-poseung.html</code> 하부 페이지가 연결되어 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="call-banner">
+      <div class="wrap call-banner-inner">
+        <div>
+          <span class="sec-num">DIRECT CALL</span>
+          <h2>오늘밤테라피 평택점 상담 연결</h2>
+          <p>평택 전 권역 안내 · pt-tonight-therapy.pages.dev</p>
+        </div>
+        <a href="tel:0507-1280-3199" class="banner-phone">0507-1280-3199 ↗</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
+  <footer class="foot">
+    <div class="wrap foot-inner">
       <div>
         <strong>오늘밤테라피 평택점</strong>
-        <p>평택 전 지역 안내 · 대표번호 0507-1280-3199 · pt-tonight-therapy.pages.dev</p>
+        <p>평택 권역 안내 · 0507-1280-3199 · https://pt-tonight-therapy.pages.dev/</p>
       </div>
-      <div class="footer-links">
+      <div class="foot-nav">
         <a href="./index.html">메인</a>
         <a href="./regions/pyeongtaek-station.html">평택역·비전동</a>
         <a href="./regions/sosabeol.html">소사벌·합정동</a>
@@ -159,9 +342,9 @@
     </div>
   </footer>
 
-  <div class="mobile-dock">
-    <button type="button" id="copyPhoneDock" class="dock-copy">번호 복사</button>
-    <a href="tel:0507-1280-3199" class="dock-call">0507-1280-3199 전화하기</a>
+  <div class="sticky-call">
+    <button type="button" id="copyStickyBtn" class="sticky-copy">번호 복사</button>
+    <a href="tel:0507-1280-3199" class="sticky-dial">전화 상담 0507-1280-3199 ↗</a>
   </div>
 
   <script src="./script.js"></script>

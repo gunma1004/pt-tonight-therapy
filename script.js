@@ -1,36 +1,44 @@
 const PHONE = "0507-1280-3199";
 
-function attachCopy(buttonId, toastId) {
-  const btn = document.getElementById(buttonId);
-  const toast = document.getElementById(toastId);
-  if (!btn) return;
+function bindCopy(id) {
+  const el = document.getElementById(id);
+  const feedback = document.getElementById("copyFeedback");
+  if (!el) return;
 
-  btn.addEventListener("click", async () => {
+  el.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(PHONE);
-      if (toast) toast.textContent = `연락처(${PHONE})가 복사되었습니다.`;
+      if (feedback) feedback.textContent = `연락처(${PHONE})가 복사되었습니다.`;
     } catch {
-      if (toast) toast.textContent = `연락처: ${PHONE}`;
+      if (feedback) feedback.textContent = `연락처: ${PHONE}`;
     }
   });
 }
 
-attachCopy("copyPhoneHero", "heroToast");
-attachCopy("copyPhoneDock", "heroToast");
+bindCopy("copyBtn");
+bindCopy("copyStickyBtn");
 
-const chips = document.querySelectorAll(".filter-chip");
-const cards = document.querySelectorAll(".zone-card");
+const timePills = document.querySelectorAll(".time-pill");
+const timeLabels = document.querySelectorAll(".js-time-label");
 
-chips.forEach((chip) => {
-  chip.addEventListener("click", () => {
-    const filter = chip.dataset.filter;
-    chips.forEach((c) => c.classList.remove("active"));
-    chip.classList.add("active");
-
-    cards.forEach((card) => {
-      const cat = card.dataset.category;
-      const show = filter === "all" || cat === filter;
-      card.classList.toggle("hidden", !show);
+timePills.forEach((pill) => {
+  pill.addEventListener("click", () => {
+    const selected = pill.dataset.time;
+    timePills.forEach((p) => p.classList.remove("active"));
+    pill.classList.add("active");
+    timeLabels.forEach((label) => {
+      label.textContent = selected;
     });
+  });
+});
+
+document.querySelectorAll(".acc-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const item = btn.closest(".acc-item");
+    if (!item) return;
+    const open = item.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+    const sign = btn.querySelector(".acc-sign");
+    if (sign) sign.textContent = open ? "−" : "+";
   });
 });
